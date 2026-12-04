@@ -237,11 +237,11 @@ I make games, from 2D platformers in **Unity & C#** to a full Roblox game in **L
 <br/>
 
 <!-- DEVLOG:START -->
-- [Holmes-99 pushed dicom-viewer](https://github.com/Holmes-99/dicom-viewer/compare/4f224daa3b...f583054782)
-- [Holmes-99 pushed dicom-viewer](https://github.com/Holmes-99/dicom-viewer/compare/78f779ea4b...4f224daa3b)
-- [Holmes-99 opened an issue in Holmes-99](https://github.com/Holmes-99/Holmes-99/issues/2)
-- [Holmes-99 labeled an issue in Holmes-99](https://github.com/Holmes-99/Holmes-99/issues/2)
-- [Holmes-99 released v1.0.1 at Holmes-99/web-effects](https://github.com/Holmes-99/web-effects/releases/tag/v1.0.1)
+- [Holmes-99 released v1.0.0-classic at Holmes-99/dicom-viewer](https://github.com/Holmes-99/dicom-viewer/releases/tag/v1.0.0-classic)
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/979bbad779...87a4633e56)
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/824829070e...979bbad779)
+- [Holmes-99 pushed ml-classification-playtennis-cancer](https://github.com/Holmes-99/ml-classification-playtennis-cancer/compare/e6563a9553...77d5d07a58)
+- [Holmes-99 pushed task-management-system-c](https://github.com/Holmes-99/task-management-system-c/compare/fa411d3987...95c48ae4dc)
 <!-- DEVLOG:END -->
 
 </details>
