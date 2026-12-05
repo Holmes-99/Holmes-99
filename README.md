@@ -31,14 +31,14 @@ I make games in Unity, Roblox and Three.js, and I enjoy the low-level side just 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Holmes-99/GrowABrainrot"><img src="https://holmes-99.github.io/assets/world.jpg" width="100%" alt="Grow a Brainrot"/></a>
+<a href="https://github.com/Holmes-99/GrowABrainrot"><img src="assets/cards/brainrot.svg" width="100%" alt="Grow a Brainrot"/></a>
 <br/><sub><code>Luau · Roblox Studio · Live on Roblox</code></sub>
 <h3><a href="https://github.com/Holmes-99/GrowABrainrot">Grow a Brainrot</a></h3>
 A creature-collecting Roblox game. Brew potions, grow creatures from mixed-up body parts, battle in the Colosseum, bet and trade
 <br/><br/><a href="https://www.roblox.com/games/109448329924596">Play on Roblox</a> · <a href="https://github.com/Holmes-99/GrowABrainrot">Source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://junior-astronaut-sheclipse.netlify.app/junior-astronaut/"><img src="https://holmes-99.github.io/assets/junior-astronaut.jpg" width="100%" alt="Junior Astronaut"/></a>
+<a href="https://junior-astronaut-sheclipse.netlify.app/junior-astronaut/"><img src="assets/cards/astronaut.svg" width="100%" alt="Junior Astronaut"/></a>
 <br/><sub><code>Three.js · NASA Space Apps 2026</code></sub>
 <h3><a href="https://junior-astronaut-sheclipse.netlify.app/junior-astronaut/">Junior Astronaut</a></h3>
 A 3D game that trains kids aged 7 to 12 to think like astronauts, using real NASA data. Built with team SHEclipse
@@ -47,14 +47,14 @@ A 3D game that trains kids aged 7 to 12 to think like astronauts, using real NAS
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://kaff-asl.netlify.app"><img src="https://holmes-99.github.io/assets/kaff-signer.jpg" width="100%" alt="Kaff – ASL learning app"/></a>
+<a href="https://kaff-asl.netlify.app"><img src="assets/cards/kaff.svg" width="100%" alt="Kaff – ASL learning app"/></a>
 <br/><sub><code>TypeScript · 3D signer · In browser</code></sub>
 <h3><a href="https://kaff-asl.netlify.app">Kaff – ASL learning app</a></h3>
 Learn American Sign Language one sign at a time, with a 3D signer you can turn, slow down and sign along to songs with
 <br/><br/><a href="https://kaff-asl.netlify.app">Try it</a> · <a href="https://github.com/Holmes-99/kaff">Source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Holmes-99/dicom-viewer"><img src="https://holmes-99.github.io/assets/dicom.png" width="100%" alt="DICOM Viewer"/></a>
+<a href="https://github.com/Holmes-99/dicom-viewer"><img src="assets/cards/dicom.svg" width="100%" alt="DICOM Viewer"/></a>
 <br/><sub><code>Electron · Windows, Mac, browser · Released</code></sub>
 <h3><a href="https://github.com/Holmes-99/dicom-viewer">DICOM Viewer</a></h3>
 A free, offline viewer for CT, MR, X-ray, ultrasound and PET scans that opens patient CDs. I built it for my father and brother, and now they and their colleagues use it
@@ -63,14 +63,14 @@ A free, offline viewer for CT, MR, X-ray, ultrasound and PET scans that opens pa
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://holmes-99.itch.io/frog-hop-fly-hunt"><img src="https://holmes-99.github.io/assets/frog-hop.gif" width="100%" alt="Frog Hop: Fly Hunt"/></a>
+<a href="https://holmes-99.itch.io/frog-hop-fly-hunt"><img src="assets/cards/frog.svg" width="100%" alt="Frog Hop: Fly Hunt"/></a>
 <br/><sub><code>Unity 6 · C# · On itch.io</code></sub>
 <h3><a href="https://holmes-99.itch.io/frog-hop-fly-hunt">Frog Hop: Fly Hunt</a></h3>
 A 2D swamp platformer I made solo. Hop, dodge the water and hunt flies, with camera shake, particle bursts and a full music and sound pass
 <br/><br/><a href="https://holmes-99.itch.io/frog-hop-fly-hunt">Play on itch.io</a> · <a href="https://github.com/Holmes-99/FrogHopFlyHunt">Source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Holmes-99/SecureVault"><img src="https://holmes-99.github.io/assets/securevault.png" width="100%" alt="SecureVault"/></a>
+<a href="https://github.com/Holmes-99/SecureVault"><img src="assets/cards/vault.svg" width="100%" alt="SecureVault"/></a>
 <br/><sub><code>Python · Applied cryptography</code></sub>
 <h3><a href="https://github.com/Holmes-99/SecureVault">SecureVault</a></h3>
 End-to-end encrypted file sharing over an untrusted server. AES-256-GCM, X25519, Ed25519 and HKDF written from scratch, with a live woman-in-the-middle demo
@@ -82,7 +82,7 @@ End-to-end encrypted file sharing over an untrusted server. AES-256-GCM, X25519,
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Holmes-99/maze-solver-micromouse"><img src="https://raw.githubusercontent.com/Holmes-99/maze-solver-micromouse/main/media/speedrun.gif" width="100%" alt="Toots the micromouse racing through the maze"/></a>
+<a href="https://github.com/Holmes-99/maze-solver-micromouse"><img src="assets/cards/micromouse.svg" width="100%" alt="Toots the micromouse racing through the maze"/></a>
 </td>
 <td width="50%" valign="top">
 <sub><code>ESP32 · Floodfill · Team project</code></sub>
