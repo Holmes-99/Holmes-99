@@ -131,6 +131,22 @@ An ESP32 robot that maps an 8×8 maze on its own, then races the shortest path t
 <tr><td valign="top"><b>Tools</b></td><td>Git · GitHub · Linux · VS Code · Visual Studio · Android Studio · Eclipse</td></tr>
 </table>
 
+## Player stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/rpg-sheet-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/rpg-sheet-light.svg" />
+  <img alt="Character sheet built from my real GitHub stats: level, commits this year, streak and top languages" src="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/rpg-sheet-dark.svg" width="100%"/>
+</picture>
+
+## My year in commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/github-contribution-grid-snake.svg" />
+  <img alt="A coral worm eating its way through my contribution graph" src="https://raw.githubusercontent.com/Holmes-99/Holmes-99/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
+
 <details>
 <summary><b>Recent activity</b></summary>
 <br/>

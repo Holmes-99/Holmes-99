@@ -38,7 +38,7 @@ if (!username || !token) {
 // writing: Frog Hop: Fly Hunt (itch.io + Unity Play). Bump this by hand
 // when another game gets a public build, there's no API for "did I ship
 // this."
-const SHIPPED_GAMES = 1;
+const SHIPPED_GAMES = 3; // Grow a Brainrot, Frog Hop, Junior Astronaut
 
 const COMMITS_PER_LEVEL = 25;
 const XP_BAR_MAX = 200; // commits this year for a "full" bar
@@ -46,31 +46,18 @@ const HP_BAR_MAX = 30; // day streak for a "full" bar
 const BAR_SEGMENTS = 20;
 
 const PALETTES = {
+  // Same blueprint colors as the portfolio and the project cards.
   dark: {
-    bg: "#0d1117",
-    panel: "#161b22",
-    border: "#39d353",
-    borderInner: "#1F4E79",
-    text: "#e6edf3",
-    label: "#39d353",
-    xpFill: "#2E86AB",
-    xpEmpty: "#21262d",
-    hpFill: "#e05252",
-    hpEmpty: "#21262d",
-    chip: "#1F4E79",
+    bg: "#0d1826", grid: "#9fb8d8", gridOpacity: ".07", line: "#ededed", lineOpacity: ".1",
+    text: "#ededed", label: "#a9c1e0", muted: "#6f88a8",
+    xpFill: "#fa5c5c", xpEmpty: "#1b2a40", hpFill: "#a9c1e0", hpEmpty: "#1b2a40",
+    chip: "#a9c1e0", chipText: "#a9c1e0",
   },
   light: {
-    bg: "#ffffff",
-    panel: "#f6f8fa",
-    border: "#216e39",
-    borderInner: "#1F4E79",
-    text: "#24292f",
-    label: "#216e39",
-    xpFill: "#2E86AB",
-    xpEmpty: "#d0d7de",
-    hpFill: "#cf2222",
-    hpEmpty: "#d0d7de",
-    chip: "#1F4E79",
+    bg: "#f4f7fb", grid: "#3d5878", gridOpacity: ".08", line: "#0d1826", lineOpacity: ".12",
+    text: "#1a2433", label: "#3d5878", muted: "#6f88a8",
+    xpFill: "#d94848", xpEmpty: "#dde5ef", hpFill: "#3d5878", hpEmpty: "#dde5ef",
+    chip: "#3d5878", chipText: "#3d5878",
   },
 };
 
@@ -111,15 +98,15 @@ function buildSvg(stats, paletteName) {
   const level = Math.floor(stats.totalCommits / COMMITS_PER_LEVEL) + 1;
   const xpFraction = stats.commitsThisYear / XP_BAR_MAX;
   const hpFraction = stats.currentStreak / HP_BAR_MAX;
-  const inventory = stats.topLanguages.slice(0, 6);
+  const inventory = stats.topLanguages.slice(0, 6).map((l) => (l === "Jupyter Notebook" ? "Jupyter" : l));
   const quests = stats.mergedPrCount + stats.publicRepos;
 
   const width = 640;
-  const height = 360;
+  const height = 316;
 
-  let y = 70;
+  let y = 92;
   const line = (label, value, extra = "") => {
-    const out = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.text}"><tspan fill="${p.label}" font-weight="bold">${escapeXml(label)}:</tspan> ${escapeXml(value)}</text>${extra}`;
+    const out = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.text}"><tspan fill="${p.label}">${escapeXml(label)}:</tspan> ${escapeXml(value)}</text>${extra}`;
     y += 26;
     return out;
   };
@@ -128,32 +115,34 @@ function buildSvg(stats, paletteName) {
   const levelLine = line("LEVEL", String(level));
   y += 4;
 
-  const xpBar = segmentedBar(140, y - 12, 460, 12, xpFraction, p.xpFill, p.xpEmpty);
-  const xpLine = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}" font-weight="bold">XP:</text>${xpBar}<text x="610" y="${y}" font-family="${FONT}" font-size="10" fill="${p.text}" text-anchor="end">${stats.commitsThisYear}</text>`;
+  const xpBar = segmentedBar(140, y - 12, 420, 12, xpFraction, p.xpFill, p.xpEmpty);
+  const xpLine = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}">XP:</text>${xpBar}<text x="610" y="${y}" font-family="${FONT}" font-size="10" fill="${p.text}" text-anchor="end">${stats.commitsThisYear}</text>`;
   y += 30;
 
-  const hpBar = segmentedBar(140, y - 12, 460, 12, hpFraction, p.hpFill, p.hpEmpty);
-  const hpLine = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}" font-weight="bold">HP:</text>${hpBar}<text x="610" y="${y}" font-family="${FONT}" font-size="10" fill="${p.text}" text-anchor="end">${stats.currentStreak}d</text>`;
+  const hpBar = segmentedBar(140, y - 12, 420, 12, hpFraction, p.hpFill, p.hpEmpty);
+  const hpLine = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}">HP:</text>${hpBar}<text x="610" y="${y}" font-family="${FONT}" font-size="10" fill="${p.text}" text-anchor="end">${stats.currentStreak}d</text>`;
   y += 34;
 
-  const invLabel = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}" font-weight="bold">INVENTORY:</text>`;
+  const invLabel = `<text x="30" y="${y}" font-family="${FONT}" font-size="13" fill="${p.label}">INVENTORY:</text>`;
   y += 22;
   const invChips = inventory
     .map((lang, i) => {
       const cx = 30 + i * 100;
-      return `<rect x="${cx}" y="${y - 16}" width="92" height="22" rx="3" fill="${p.chip}"/><text x="${cx + 46}" y="${y}" font-family="${FONT}" font-size="11" fill="#ffffff" text-anchor="middle">${escapeXml(lang)}</text>`;
+      return `<rect x="${cx}" y="${y - 16}" width="92" height="22" rx="6" fill="none" stroke="${p.chip}" stroke-opacity=".45"/><text x="${cx + 46}" y="${y - 1}" font-family="${FONT}" font-size="11" fill="${p.chipText}" text-anchor="middle">${escapeXml(lang)}</text>`;
     })
     .join("");
   y += 34;
 
-  const questsLine = line("QUESTS COMPLETED", `${quests} (${stats.mergedPrCount} PRs merged, ${stats.publicRepos} repos)`);
+  const questsLine = line("QUESTS COMPLETED", `${stats.publicRepos} public repos`);
   const achievementsLine = line("ACHIEVEMENTS", `${SHIPPED_GAMES} game${SHIPPED_GAMES === 1 ? "" : "s"} shipped`);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
-  ${pixelBorder(0, 0, width, height, p.border)}
-  ${pixelBorder(4, 4, width - 8, height - 8, p.panel)}
-  <text x="${width / 2}" y="34" text-anchor="middle" font-family="${FONT}" font-size="18" font-weight="bold" fill="${p.text}">${escapeXml(stats.name)}</text>
-  <text x="${width / 2}" y="54" text-anchor="middle" font-family="${FONT}" font-size="11" fill="${p.label}">@${escapeXml(stats.login)} the Pixel Artificer</text>
+  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="${p.grid}" stroke-opacity="${p.gridOpacity}"/></pattern></defs>
+  <rect width="${width}" height="${height}" rx="14" fill="${p.bg}"/>
+  <rect width="${width}" height="${height}" rx="14" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="14" fill="none" stroke="${p.line}" stroke-opacity="${p.lineOpacity}"/>
+  <text x="${width / 2}" y="34" text-anchor="middle" font-family="${FONT}" font-size="18" font-weight="600" fill="${p.text}">${escapeXml(stats.name)}</text>
+  <text x="${width / 2}" y="54" text-anchor="middle" font-family="${FONT}" font-size="11" fill="${p.muted}">@${escapeXml(stats.login)} the Pixel Artificer</text>
   ${classLine}
   ${levelLine}
   ${xpLine}
