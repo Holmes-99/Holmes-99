@@ -152,11 +152,11 @@ An ESP32 robot that maps an 8×8 maze on its own, then races the shortest path t
 <br/>
 
 <!-- DEVLOG:START -->
-- [Holmes-99 released v1.0.0-classic at Holmes-99/dicom-viewer](https://github.com/Holmes-99/dicom-viewer/releases/tag/v1.0.0-classic)
-- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/979bbad779...87a4633e56)
-- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/824829070e...979bbad779)
-- [Holmes-99 pushed ml-classification-playtennis-cancer](https://github.com/Holmes-99/ml-classification-playtennis-cancer/compare/e6563a9553...77d5d07a58)
-- [Holmes-99 pushed task-management-system-c](https://github.com/Holmes-99/task-management-system-c/compare/fa411d3987...95c48ae4dc)
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/92de94fec4...94a4a76331)
+- [Holmes-99 pushed dicom-viewer](https://github.com/Holmes-99/dicom-viewer/compare/69a577cac7...2351813f0f)
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/553a9b25ad...8095f7e139)
+- [Holmes-99 pushed dicom-viewer](https://github.com/Holmes-99/dicom-viewer/compare/1797333031...69a577cac7)
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/87a4633e56...28d99007be)
 <!-- DEVLOG:END -->
 
 </details>
