@@ -1,15 +1,6 @@
 <!-- Matches the portfolio at https://holmes-99.github.io -->
 
-<p align="center">
-<img src="assets/pixel/girl.png" width="104" alt="A little pixel girl with long brown hair"/>
-</p>
-
-<h1 align="center">Shatha Abualrob</h1>
-
-<p align="center">
-Aspiring game developer<br/>
-<sub>Computer engineering student at Birzeit University · Ramallah, Palestine</sub>
-</p>
+<a href="https://holmes-99.github.io"><img src="assets/banner.svg" width="100%" alt="Shatha Abualrob, aspiring game developer. Click to open the portfolio"/></a>
 
 <p align="center">
 <a href="https://holmes-99.github.io"><img src="https://img.shields.io/badge/Portfolio-FA5C5C?style=flat-square" height="28" alt="Portfolio"/></a>
