@@ -17,7 +17,7 @@
 <a href="https://holmes-99.itch.io"><img src="https://img.shields.io/badge/▶%20Play%20my%20games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play my games on itch.io"/></a>
 <a href="https://www.roblox.com/games/109448329924596"><img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Grow a Brainrot on Roblox"/></a>
 <br/>
-<a href="https://shatha-abualrob.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
+<a href="https://holmes-99.github.io"><img src="https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/shatha-abualrub-632a05331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:abualrubshatha1@gmail.com"><img src="https://img.shields.io/badge/Email-2E86AB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </td>
