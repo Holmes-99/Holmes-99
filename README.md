@@ -152,11 +152,11 @@ An ESP32 robot that maps an 8×8 maze on its own, then races the shortest path t
 <br/>
 
 <!-- DEVLOG:START -->
+- [Holmes-99 pushed kaff](https://github.com/Holmes-99/kaff/compare/be72998361...4e82e2e4c9)
 - [Holmes-99 pushed Holmes-99.github.io](https://github.com/Holmes-99/Holmes-99.github.io/compare/544a3add55...0e328ace26)
 - [Holmes-99 pushed Holmes-99.github.io](https://github.com/Holmes-99/Holmes-99.github.io/compare/a53161143e...0e328ace26)
 - [Holmes-99 pushed Holmes-99.github.io](https://github.com/Holmes-99/Holmes-99.github.io/compare/740ac4392a...5574b5c647)
 - [Holmes-99 created a branch](https://github.com/Holmes-99/Holmes-99.github.io/compare/0000000000...740ac4392a)
-- [Holmes-99 opened a pull request in kaff](https://github.com/Holmes-99/kaff/pull/6)
 <!-- DEVLOG:END -->
 
 </details>
